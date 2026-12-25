@@ -1,6 +1,7 @@
 import streamlit as st
 from agent import app
-from config import *
+import streamlit as st
+ELEVENLABS_API_KEY = st.secrets["ELEVENLABS_API_KEY"]
 from elevenlabs.client import ElevenLabs
 
 st.title("Sarah - Doctor Receptionist")
