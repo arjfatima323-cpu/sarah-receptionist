@@ -1,9 +1,10 @@
+langchain-groq
 streamlit
 langgraph
 langchain
+langchain-groq
 elevenlabs
 SpeechRecognition
 sounddevice
 scipy
 groq
-langchain-groq
