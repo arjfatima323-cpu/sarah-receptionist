@@ -1,7 +1,8 @@
 from langgraph.graph import StateGraph, START, END
 from typing import TypedDict
 from langchain_groq import ChatGroq
-from config import GROQ_API_KEY
+import streamlit as st
+GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
 
 class State(TypedDict):
     message: str
