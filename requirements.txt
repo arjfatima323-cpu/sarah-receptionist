@@ -6,3 +6,4 @@ SpeechRecognition
 sounddevice
 scipy
 groq
+langchain-groq
