@@ -1,0 +1,8 @@
+streamlit
+langgraph
+langchain
+elevenlabs
+SpeechRecognition
+sounddevice
+scipy
+groq
